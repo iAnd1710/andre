@@ -4,6 +4,6 @@ app:
   buildType: 'static'
   deployPath: '.output/public'
   deployEntry: '.output/public/index.html'
-  title: 'André · Transformo ideias em produtos'
-  description: 'Na Apptime, criamos produtos de IA para ajudar negócios a crescer. Fora do trabalho, sigo movido por conhecimento, fé e boas experiências.'
+  title: 'André · Plataformas de IA com a sua marca'
+  description: 'Plataformas de IA com a sua marca para agências, criadores de conteúdo e negócios. Conheça meu trabalho na Apptime e os produtos que estou construindo.'
   keywords: 'Apptime, Nuxt.js, TypeScript, Tailwind CSS'
