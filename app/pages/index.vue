@@ -17,11 +17,11 @@ const projects = [
     tone: 'cathedra',
   },
   {
-    name: 'Forus Flow',
-    description: 'Um espaço para escrever e pensar com IA.',
-    href: 'https://forusflow.com/?utm_source=andre',
-    image: 'https://storage.googleapis.com/storage.apptime.app/public/artifacts/STYLPrrEQb3eH4t3xOEZ/imgHd.png',
-    tone: 'forus',
+    name: 'Foco Station',
+    description: 'Estudos e conteúdo profundo com IA como copiloto.',
+    href: 'https://focostation.com',
+    image: '/images/foco-station.png',
+    tone: 'foco',
   },
   {
     name: 'Kipflow',
