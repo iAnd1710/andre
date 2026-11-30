@@ -27,7 +27,7 @@ const projects = [
   {
     name: 'Foco Station',
     description: 'Estudos e conteúdo profundo com IA como copiloto.',
-    href: 'https://focostation.com',
+    href: 'https://focostation.com/?utm_source=andre',
     image: '/images/foco-station.png',
     tone: 'foco',
   },
@@ -62,30 +62,48 @@ const portrait =
 <template>
   <main class="personal-site">
     <div class="ambient" aria-hidden="true"></div>
+    <SpaceSky />
 
     <div class="page-shell">
       <section id="top" class="hero" aria-labelledby="hero-title">
-        <h1 id="hero-title">
-          Plataformas de IA<br />feitas para <em>o seu negócio.</em>
-        </h1>
-        <p class="hero-copy">
-          Criamos plataformas de inteligência artificial com a sua marca —
-          pensadas para aproximar negócios de seus clientes e abrir espaço para
-          crescer.
-        </p>
-        <NuxtLink class="primary-cta" to="/captura">
-          <span class="cta-copy">
-            <span class="cta-title"
-              >Conheça as plataformas de IA para o seu negócio</span
-            >
-            <span class="cta-description"
-              >Conte sua ideia e vamos conversar sobre o próximo passo.</span
-            >
-          </span>
-          <span class="cta-arrow"
-            ><ArrowRight :size="23" :stroke-width="1.8"
-          /></span>
-        </NuxtLink>
+        <div class="hero-main">
+          <h1 id="hero-title">
+            Plataformas de IA<br />feitas para <em>o seu negócio.</em>
+          </h1>
+          <p class="hero-copy">
+            Para agências, criadores de conteúdo e negócios que querem oferecer
+            a própria inteligência artificial, com a sua marca, e conquistar mais
+            clientes.
+          </p>
+          <div class="hero-actions">
+            <NuxtLink class="primary-cta" to="/captura">
+              Conte sua ideia
+              <ArrowRight :size="19" :stroke-width="2" aria-hidden="true" />
+            </NuxtLink>
+            <p class="cta-note">
+              Algumas perguntas sobre o seu negócio e o que você busca.
+            </p>
+          </div>
+        </div>
+        <figure class="product-shot">
+          <a
+            href="https://apptime.ai/?utm_source=andre"
+            target="_blank"
+            rel="noreferrer"
+          >
+            <span class="shot-bar" aria-hidden="true">
+              <i></i><i></i><i></i>
+              <span>apptime.ai</span>
+            </span>
+            <img
+              src="/images/apptime-tela.jpg"
+              width="1210"
+              height="954"
+              alt="Tela da Apptime perguntando o que criar, com modelos de link na bio, site e portfólio"
+            />
+          </a>
+          <figcaption>Por dentro da Apptime.</figcaption>
+        </figure>
       </section>
 
       <section id="sobre" class="about" aria-label="Sobre André">
@@ -98,8 +116,8 @@ const portrait =
           </p>
           <p class="personal-line">
             Antes do ChatGPT, desenvolvemos um carro autônomo com IA que venceu
-            uma competição oferecida pela Intel. Essa vontade de transformar
-            ideias em produtos me levou a co-fundar a Apptime, apoiada pelo
+            uma competição promovida pela Intel. Essa vontade de transformar
+            ideias em produtos me levou a cofundar a Apptime, apoiada pelo
             Google. Fora do trabalho, sigo em busca de conhecimento, fé e boas
             experiências.
           </p>
@@ -255,6 +273,64 @@ a {
   font-family: 'DM Mono', monospace;
   letter-spacing: 0.15em;
 }
+.hero-main {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+.product-shot {
+  width: min(100%, 780px);
+  margin: 20px 0 0;
+}
+.product-shot a {
+  display: block;
+  overflow: hidden;
+  border: 1px solid rgba(221, 213, 193, 0.22);
+  border-radius: 14px;
+  background: #121317;
+  box-shadow:
+    0 24px 60px rgba(0, 0, 0, 0.5),
+    0 0 70px rgba(217, 180, 109, 0.1);
+  text-decoration: none;
+  transition:
+    transform 0.2s,
+    border-color 0.2s;
+}
+.product-shot a:hover {
+  border-color: rgba(217, 180, 109, 0.8);
+}
+.shot-bar {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 10px 14px;
+  border-bottom: 1px solid rgba(221, 213, 193, 0.12);
+  background: #181a20;
+}
+.shot-bar i {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: rgba(221, 213, 193, 0.24);
+}
+.shot-bar span {
+  margin-left: 8px;
+  color: #a9aaa7;
+  font:
+    12px 'DM Mono',
+    monospace;
+}
+.product-shot img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+.product-shot figcaption {
+  margin-top: 10px;
+  color: #a9aaa7;
+  font-size: 12px;
+}
 .hero h1 {
   max-width: 800px;
   margin: 18px 0 14px;
@@ -275,68 +351,46 @@ a {
   font-size: 16px;
   line-height: 1.6;
 }
+.hero-actions {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 12px;
+  margin-top: 28px;
+}
 .primary-cta {
-  width: min(100%, 780px);
-  min-height: 80px;
-  display: grid;
-  grid-template-columns: minmax(0, 1fr) 42px;
+  min-height: 52px;
+  display: inline-flex;
   align-items: center;
-  gap: 17px;
-  margin-top: 20px;
-  padding: 11px 16px;
-  border: 1px solid rgba(217, 180, 109, 0.4);
-  border-radius: 14px;
-  background: linear-gradient(
-    105deg,
-    rgba(217, 180, 109, 0.12),
-    rgba(10, 16, 23, 0.93) 46%,
-    rgba(10, 16, 23, 0.78)
-  );
-  color: #f3f0e9;
+  justify-content: center;
+  gap: 12px;
+  padding: 13px 28px;
+  border-radius: 999px;
+  background: #d9b46d;
+  box-shadow: 0 10px 30px rgba(217, 180, 109, 0.22);
+  color: #17140f;
+  font-size: 16px;
+  font-weight: 600;
   text-decoration: none;
   transition:
     transform 0.2s,
-    border-color 0.2s,
     background 0.2s;
 }
 .primary-cta:hover {
   transform: translateY(-2px);
-  border-color: rgba(217, 180, 109, 0.8);
-  background: linear-gradient(
-    105deg,
-    rgba(217, 180, 109, 0.18),
-    rgba(10, 16, 23, 0.95) 46%,
-    rgba(10, 16, 23, 0.82)
-  );
+  background: #e5c37f;
 }
-.cta-copy {
-  min-width: 0;
-  display: grid;
-  gap: 4px;
-}
-.cta-title {
-  font:
-    500 clamp(19px, 2.1vw, 24px)/1.2 'Playfair Display',
-    Georgia,
-    serif;
-}
-.cta-description {
-  color: #a9aaa7;
-  font-size: 11px;
-  line-height: 1.4;
-}
-.cta-arrow {
-  width: 42px;
-  height: 42px;
-  display: grid;
-  place-items: center;
-  border-radius: 50%;
-  background: #d9b46d;
-  color: #17140f;
+.primary-cta svg {
   transition: transform 0.2s;
 }
-.primary-cta:hover .cta-arrow {
+.primary-cta:hover svg {
   transform: translateX(3px);
+}
+.cta-note {
+  margin: 0;
+  color: #a9aaa7;
+  font-size: 13px;
+  line-height: 1.5;
 }
 .about {
   min-height: 156px;
@@ -375,7 +429,7 @@ a {
   margin-top: 4px !important;
   color: #d2ae68;
   font:
-    10px 'DM Mono',
+    12px 'DM Mono',
     monospace;
   letter-spacing: 0.05em;
 }
@@ -386,7 +440,8 @@ a {
 .personal-line {
   margin-top: 8px !important;
   color: #aaa9a4;
-  font-size: 13px;
+  font-size: 14px;
+  line-height: 1.6;
 }
 .projects {
   padding: 160px 0 70px;
@@ -400,7 +455,7 @@ a {
 .section-kicker {
   margin: 0 0 10px;
   color: #c3a15f;
-  font-size: 9px;
+  font-size: 12px;
 }
 .section-heading h2 {
   margin: 0;
@@ -413,7 +468,7 @@ a {
 .section-note {
   margin: 0 0 4px;
   color: #888a89;
-  font-size: 11px;
+  font-size: 13px;
   line-height: 1.6;
   text-align: right;
 }
@@ -467,7 +522,7 @@ a {
 .project-description {
   overflow: hidden;
   color: #9d9e9c;
-  font-size: 12px;
+  font-size: 14px;
   line-height: 1.5;
   text-overflow: ellipsis;
   white-space: nowrap;
@@ -496,7 +551,8 @@ a {
   align-items: center;
   gap: 8px;
   color: #aaa9a5;
-  font-size: 12px;
+  min-height: 24px;
+  font-size: 13px;
   text-decoration: none;
   transition: color 0.2s;
 }
@@ -511,7 +567,8 @@ a {
   align-items: center;
   gap: 5px;
   color: #777b7a;
-  font-size: 10px;
+  min-height: 24px;
+  font-size: 12px;
   text-decoration: none;
   transition: color 0.2s;
 }
@@ -520,11 +577,30 @@ a {
 }
 .motto {
   color: #bd9d5d;
-  font-size: 9px;
+  font-size: 11px;
 }
 a:focus-visible {
   outline: 2px solid #e0bd75;
   outline-offset: 4px;
+}
+@media (min-width: 1000px) {
+  .hero {
+    flex-direction: row;
+    align-items: center;
+    gap: 36px;
+  }
+  .hero-main {
+    flex: 1.15 1 0;
+    min-width: 0;
+  }
+  .hero h1 {
+    font-size: clamp(44px, 4.2vw, 56px);
+  }
+  .product-shot {
+    flex: 1 1 0;
+    min-width: 0;
+    margin-top: 0;
+  }
 }
 @media (max-width: 640px) {
   .page-shell {
@@ -540,27 +616,16 @@ a:focus-visible {
   }
   .hero-copy {
     max-width: 440px;
-    font-size: 13px;
+    font-size: 15px;
     line-height: 1.5;
   }
-  .primary-cta {
-    grid-template-columns: minmax(0, 1fr) 36px;
-    gap: 10px;
-    min-height: 66px;
-    margin-top: 16px;
-    padding: 9px 11px;
-    border-radius: 11px;
+  .hero-actions {
+    align-self: stretch;
+    align-items: stretch;
+    margin-top: 22px;
   }
-  .cta-title {
-    font-size: 15px;
-  }
-  .cta-arrow {
-    width: 36px;
-    height: 36px;
-  }
-  .cta-arrow svg {
-    width: 18px;
-    height: 18px;
+  .cta-note {
+    text-align: center;
   }
   .about {
     min-height: 120px;
@@ -578,9 +643,8 @@ a:focus-visible {
     line-height: 1.5;
   }
   .personal-line {
-    max-width: 260px;
-    font-size: 11px;
-    line-height: 1.45;
+    font-size: 13px;
+    line-height: 1.55;
   }
   .projects {
     padding: 120px 0 51px;
@@ -611,7 +675,7 @@ a:focus-visible {
   .project-description {
     display: -webkit-box;
     overflow: hidden;
-    font-size: 11px;
+    font-size: 13px;
     white-space: normal;
     -webkit-box-orient: vertical;
     -webkit-line-clamp: 2;
@@ -621,14 +685,16 @@ a:focus-visible {
   }
   .socials a {
     gap: 6px;
-    font-size: 11px;
+    font-size: 12px;
   }
   .footer-bottom {
+    flex-wrap: wrap;
+    gap: 12px;
     margin-top: 28px;
   }
   .motto {
-    font-size: 8px;
-    letter-spacing: 0.09em;
+    font-size: 10px;
+    letter-spacing: 0.07em;
   }
 }
 @media (max-width: 380px) {
@@ -640,8 +706,123 @@ a:focus-visible {
     width: 40px;
     height: 40px;
   }
-  .motto {
-    font-size: 7px;
+}
+/* Animações */
+.ambient {
+  transform-origin: 50% 30%;
+  animation: ambient-zoom 36s ease-in-out infinite alternate;
+}
+.hero h1,
+.hero-copy,
+.hero-actions,
+.product-shot,
+.about {
+  animation: rise 0.8s cubic-bezier(0.2, 0.7, 0.2, 1) both;
+}
+.hero-copy {
+  animation-delay: 0.12s;
+}
+.hero-actions {
+  animation-delay: 0.24s;
+}
+.product-shot {
+  animation-delay: 0.34s;
+}
+.about {
+  animation-delay: 0.46s;
+}
+.hero h1 em {
+  padding: 0 0.08em 0.08em 0;
+  background: linear-gradient(
+      100deg,
+      #d8b873 35%,
+      #fff0c9 48%,
+      #d8b873 62%
+    )
+    0 0 / 260% 100%;
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  -webkit-box-decoration-break: clone;
+  box-decoration-break: clone;
+  animation: shine 7s ease-in-out infinite;
+}
+.product-shot a {
+  animation: float 8s ease-in-out infinite;
+}
+.primary-cta {
+  position: relative;
+  overflow: hidden;
+}
+.primary-cta::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: -45%;
+  width: 35%;
+  background: linear-gradient(
+    100deg,
+    transparent,
+    rgba(255, 255, 255, 0.55),
+    transparent
+  );
+  pointer-events: none;
+  animation: sweep 5s ease-in-out 1.6s infinite;
+}
+@supports (animation-timeline: view()) {
+  .section-heading,
+  .project-card,
+  .footer {
+    animation: rise linear both;
+    animation-timeline: view();
+    animation-range: entry 0% entry 90%;
+  }
+}
+@keyframes rise {
+  from {
+    opacity: 0;
+    transform: translateY(22px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+@keyframes ambient-zoom {
+  from {
+    transform: scale(1);
+  }
+  to {
+    transform: scale(1.08);
+  }
+}
+@keyframes shine {
+  0%,
+  45% {
+    background-position: 100% 0;
+  }
+  80%,
+  100% {
+    background-position: 0 0;
+  }
+}
+@keyframes float {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-10px);
+  }
+}
+@keyframes sweep {
+  0% {
+    left: -45%;
+  }
+  30%,
+  100% {
+    left: 125%;
   }
 }
 @media (prefers-reduced-motion: reduce) {
@@ -652,7 +833,7 @@ a:focus-visible {
   *::before,
   *::after {
     transition-duration: 0.01ms !important;
-    animation-duration: 0.01ms !important;
+    animation: none !important;
   }
 }
 </style>

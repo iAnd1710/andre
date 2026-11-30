@@ -103,8 +103,7 @@ const defaultForm: FormDefinition = {
     },
     {
       id: 'whatsapp',
-      label:
-        'Se você respondeu "Sim" à pergunta anterior, informe seu número de WhatsApp com DDD.',
+      label: 'Seu WhatsApp com DDD (se respondeu "Sim" acima)',
       type: 'phone',
       required: false,
       placeholder: '(11) 99999-9999',
@@ -352,6 +351,7 @@ async function handleSubmit() {
 <template>
   <main class="capture-page">
     <div class="ambient" aria-hidden="true"></div>
+    <SpaceSky />
 
     <div class="capture-shell">
       <header class="capture-nav">
@@ -673,7 +673,7 @@ async function handleSubmit() {
 
 .nav-kicker {
   color: #9e9b93;
-  font-size: 10px;
+  font-size: 11px;
 }
 
 .capture-hero {
@@ -832,6 +832,11 @@ async function handleSubmit() {
 .option-card:hover {
   border-color: rgba(217, 180, 109, 0.48);
   background: rgba(217, 180, 109, 0.07);
+}
+
+.option-card:has(input:focus-visible) {
+  outline: 2px solid #e0bd75;
+  outline-offset: 3px;
 }
 
 .option-card.option-selected {
@@ -1020,7 +1025,7 @@ async function handleSubmit() {
 
 .motto {
   color: #bd9d5d;
-  font-size: 9px;
+  font-size: 11px;
 }
 
 .spin {
@@ -1079,12 +1084,32 @@ input:focus-visible {
   }
 }
 
+.capture-hero,
+.capture-form {
+  animation: capture-rise 0.8s cubic-bezier(0.2, 0.7, 0.2, 1) both;
+}
+
+.capture-form {
+  animation-delay: 0.16s;
+}
+
+@keyframes capture-rise {
+  from {
+    opacity: 0;
+    transform: translateY(18px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
 @media (prefers-reduced-motion: reduce) {
   *,
   *::before,
   *::after {
     transition-duration: 0.01ms !important;
-    animation-duration: 0.01ms !important;
+    animation: none !important;
   }
 }
 </style>

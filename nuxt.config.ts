@@ -13,34 +13,42 @@ export default defineNuxtConfig({
         lang: 'pt-BR',
         'data-theme': 'apptime',
       },
-      title: 'André · Transformo ideias em produtos',
+      title: 'André · Plataformas de IA com a sua marca',
       meta: [
         { charset: 'UTF-8' },
         { name: 'viewport', content: 'width=device-width, initial-scale=1.0' },
         {
           name: 'description',
           content:
-            'Na Apptime, criamos produtos de IA para ajudar negócios a crescer. Fora do trabalho, sigo movido por conhecimento, fé e boas experiências.',
+            'Plataformas de IA com a sua marca para agências, criadores de conteúdo e negócios. Conheça meu trabalho na Apptime e os produtos que estou construindo.',
         },
         {
           name: 'keywords',
           content:
             'André, Engenharia Mecatrônica, Data Analytics, plataformas de IA, Apptime',
         },
-        { property: 'og:title', content: 'André · Transformo ideias em produtos' },
+        { property: 'og:title', content: 'André · Plataformas de IA com a sua marca' },
         {
           property: 'og:description',
           content:
-            'Na Apptime, criamos produtos de IA para ajudar negócios a crescer. Fora do trabalho, sigo movido por conhecimento, fé e boas experiências.',
+            'Plataformas de IA com a sua marca para agências, criadores de conteúdo e negócios. Conheça meu trabalho na Apptime e os produtos que estou construindo.',
         },
         { property: 'og:type', content: 'website' },
         { property: 'og:url', content: 'https://andre.appti.me/' },
+        { property: 'og:image', content: 'https://andre.appti.me/images/og.jpg' },
+        { property: 'og:image:width', content: '1200' },
+        { property: 'og:image:height', content: '630' },
+        {
+          property: 'og:image:alt',
+          content: 'Plataformas de IA feitas para o seu negócio. André, sócio na Apptime, com os projetos Apptime, Cathedra, Foco Station e Kipflow.',
+        },
         { name: 'twitter:card', content: 'summary_large_image' },
-        { name: 'twitter:title', content: 'André · Transformo ideias em produtos' },
+        { name: 'twitter:image', content: 'https://andre.appti.me/images/og.jpg' },
+        { name: 'twitter:title', content: 'André · Plataformas de IA com a sua marca' },
         {
           name: 'twitter:description',
           content:
-            'Na Apptime, criamos produtos de IA para ajudar negócios a crescer. Fora do trabalho, sigo movido por conhecimento, fé e boas experiências.',
+            'Plataformas de IA com a sua marca para agências, criadores de conteúdo e negócios. Conheça meu trabalho na Apptime e os produtos que estou construindo.',
         },
       ],
       link: [
