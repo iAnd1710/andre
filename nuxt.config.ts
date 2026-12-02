@@ -13,25 +13,25 @@ export default defineNuxtConfig({
         lang: 'pt-BR',
         'data-theme': 'apptime',
       },
-      title: 'André · Plataformas de IA com a sua marca',
+      title: 'André · Ideias e plataformas de IA',
       meta: [
         { charset: 'UTF-8' },
         { name: 'viewport', content: 'width=device-width, initial-scale=1.0' },
         {
           name: 'description',
           content:
-            'Plataformas de IA com a sua marca para agências, criadores de conteúdo e negócios. Conheça meu trabalho na Apptime e os produtos que estou construindo.',
+            'Cofundador da Apptime. Conheça meus projetos e descubra como ter uma plataforma de IA com a sua marca.',
         },
         {
           name: 'keywords',
           content:
             'André, Engenharia Mecatrônica, Data Analytics, plataformas de IA, Apptime',
         },
-        { property: 'og:title', content: 'André · Plataformas de IA com a sua marca' },
+        { property: 'og:title', content: 'André · Ideias e plataformas de IA' },
         {
           property: 'og:description',
           content:
-            'Plataformas de IA com a sua marca para agências, criadores de conteúdo e negócios. Conheça meu trabalho na Apptime e os produtos que estou construindo.',
+            'Cofundador da Apptime. Conheça meus projetos e descubra como ter uma plataforma de IA com a sua marca.',
         },
         { property: 'og:type', content: 'website' },
         { property: 'og:url', content: 'https://andre.appti.me/' },
@@ -44,11 +44,11 @@ export default defineNuxtConfig({
         },
         { name: 'twitter:card', content: 'summary_large_image' },
         { name: 'twitter:image', content: 'https://andre.appti.me/images/og-pessoal-v5.jpg' },
-        { name: 'twitter:title', content: 'André · Plataformas de IA com a sua marca' },
+        { name: 'twitter:title', content: 'André · Ideias e plataformas de IA' },
         {
           name: 'twitter:description',
           content:
-            'Plataformas de IA com a sua marca para agências, criadores de conteúdo e negócios. Conheça meu trabalho na Apptime e os produtos que estou construindo.',
+            'Cofundador da Apptime. Conheça meus projetos e descubra como ter uma plataforma de IA com a sua marca.',
         },
       ],
       link: [
