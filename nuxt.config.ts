@@ -35,15 +35,15 @@ export default defineNuxtConfig({
         },
         { property: 'og:type', content: 'website' },
         { property: 'og:url', content: 'https://andre.appti.me/' },
-        { property: 'og:image', content: 'https://andre.appti.me/images/og.jpg' },
+        { property: 'og:image', content: 'https://andre.appti.me/images/og-pessoal-v5.jpg' },
         { property: 'og:image:width', content: '1200' },
         { property: 'og:image:height', content: '630' },
         {
           property: 'og:image:alt',
-          content: 'Plataformas de IA feitas para o seu negócio. André, sócio na Apptime, com os projetos Apptime, Cathedra, Foco Station e Kipflow.',
+          content: 'André, com o título Ideias em movimento, com propósito e os projetos Apptime, Cathedra, Kipflow e Foco Station.',
         },
         { name: 'twitter:card', content: 'summary_large_image' },
-        { name: 'twitter:image', content: 'https://andre.appti.me/images/og.jpg' },
+        { name: 'twitter:image', content: 'https://andre.appti.me/images/og-pessoal-v5.jpg' },
         { name: 'twitter:title', content: 'André · Plataformas de IA com a sua marca' },
         {
           name: 'twitter:description',

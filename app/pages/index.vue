@@ -10,19 +10,27 @@ import {
 const projects = [
   {
     name: 'Apptime',
-    description: 'Plataformas de IA para atrair e expandir clientes.',
-    href: 'https://apptime.ai/?utm_source=andre',
+    description: 'Crie um site para seu negócio e coloque suas ideias no ar.',
+    href: 'https://apptime.com.br/?utm_source=andre',
     image:
       'https://storage.googleapis.com/storage.apptime.app/public/artifacts/qzmYBLPDFygkgz6ymYTf/imgHd.png',
     tone: 'apptime',
   },
   {
     name: 'Cathedra',
-    description: 'Os fundamentos da fé católica, de forma clara.',
+    description: 'Um espaço para conhecer, estudar e aprofundar a fé católica.',
     href: 'https://cathedra.cc/?utm_source=andre',
     image:
       'https://storage.googleapis.com/storage.apptime.app/public/artifacts/eD1peP2LPrgmIWDqFySj/imgHd.png',
     tone: 'cathedra',
+  },
+  {
+    name: 'Kipflow',
+    description: 'Crie posts, imagens, vídeos e outros materiais.',
+    href: 'https://kipflow.ai/?utm_source=andre',
+    image:
+      'https://storage.googleapis.com/storage.apptime.app/public/artifacts/TbGETcrCDgV1g1xnTLXA/imgHd.png',
+    tone: 'kipflow',
   },
   {
     name: 'Foco Station',
@@ -30,14 +38,6 @@ const projects = [
     href: 'https://focostation.com/?utm_source=andre',
     image: '/images/foco-station.png',
     tone: 'foco',
-  },
-  {
-    name: 'Kipflow',
-    description: 'Mais espaço para criar. A IA cuida do repetitivo.',
-    href: 'https://kipflow.ai/?utm_source=andre',
-    image:
-      'https://storage.googleapis.com/storage.apptime.app/public/artifacts/TbGETcrCDgV1g1xnTLXA/imgHd.png',
-    tone: 'kipflow',
   },
 ];
 
@@ -65,62 +65,36 @@ const portrait =
     <SpaceSky />
 
     <div class="page-shell">
+      <nav class="quick-links" aria-label="Acesso rápido">
+        <a href="#projects-title">Projetos <ArrowRight :size="14" aria-hidden="true" /></a>
+        <a href="#social-links">Redes sociais <ArrowRight :size="14" aria-hidden="true" /></a>
+        <a href="#cathedra">Conheça a Cathedra <ArrowRight :size="14" aria-hidden="true" /></a>
+      </nav>
       <section id="top" class="hero" aria-labelledby="hero-title">
         <div class="hero-main">
+          <p class="hero-intro">Olá, eu sou André.</p>
           <h1 id="hero-title">
-            Plataformas de IA<br />feitas para <em>o seu negócio.</em>
+            Ideias em movimento,<br /><em>com propósito.</em>
           </h1>
           <p class="hero-copy">
-            Para agências, criadores de conteúdo e negócios que querem oferecer
-            a própria inteligência artificial, com a sua marca, e conquistar mais
-            clientes.
-          </p>
-          <div class="hero-actions">
-            <NuxtLink class="primary-cta" to="/captura">
-              Conte sua ideia
-              <ArrowRight :size="19" :stroke-width="2" aria-hidden="true" />
-            </NuxtLink>
-            <p class="cta-note">
-              Algumas perguntas sobre o seu negócio e o que você busca.
-            </p>
-          </div>
-        </div>
-        <figure class="product-shot">
-          <a
-            href="https://apptime.ai/?utm_source=andre"
-            target="_blank"
-            rel="noreferrer"
-          >
-            <span class="shot-bar" aria-hidden="true">
-              <i></i><i></i><i></i>
-              <span>apptime.ai</span>
-            </span>
-            <img
-              src="/images/apptime-tela.jpg"
-              width="1210"
-              height="954"
-              alt="Tela da Apptime perguntando o que criar, com modelos de link na bio, site e portfólio"
-            />
-          </a>
-          <figcaption>Por dentro da Apptime.</figcaption>
-        </figure>
-      </section>
-
-      <section id="sobre" class="about" aria-label="Sobre André">
-        <img class="portrait" :src="portrait" alt="Retrato de André" />
-        <div class="about-copy">
-          <p class="about-name">André</p>
-          <p class="credentials">
-            Engenharia Mecatrônica (FIAP) <span>·</span> Pós-graduação em Data
-            Analytics
-          </p>
-          <p class="personal-line">
             Antes do ChatGPT, desenvolvemos um carro autônomo com IA que venceu
             uma competição promovida pela Intel. Essa vontade de transformar
             ideias em produtos me levou a cofundar a Apptime, apoiada pelo
             Google. Fora do trabalho, sigo em busca de conhecimento, fé e boas
             experiências.
           </p>
+          <div class="hero-actions">
+            <p class="offer-copy">Na Apptime, criamos plataformas de IA com a sua marca para você oferecer e vender ao seu público ou usar no seu negócio.</p>
+            <NuxtLink class="primary-cta" to="/captura">Quero minha plataforma de IA <ArrowRight :size="19" aria-hidden="true" /></NuxtLink>
+          </div>
+        </div>
+        <div class="hero-profile">
+          <img class="hero-portrait" :src="portrait" alt="Retrato de André" />
+          <div class="profile-caption">
+            <span>André</span>
+            <p>Eng. Mecatrônica (FIAP) · Pós em Data Analytics</p>
+            <p class="experience-proof">+300 clientes no digital</p>
+          </div>
         </div>
       </section>
 
@@ -128,7 +102,7 @@ const portrait =
         <div class="section-heading">
           <div>
             <p class="section-kicker">UM POUCO DO QUE FAÇO</p>
-            <h2 id="projects-title">Ideias em movimento<span>.</span></h2>
+            <h2 id="projects-title">Plataformas que estamos construindo<span>.</span></h2>
           </div>
           <p class="section-note">
             Produtos que estou construindo<br />com pessoas incríveis.
@@ -164,8 +138,25 @@ const portrait =
         </div>
       </section>
 
+      <section id="cathedra" class="solutions" aria-labelledby="solutions-title">
+        <div class="solutions-intro">
+          <h2 id="solutions-title">Da nossa tecnologia para <em>a sua ideia.</em></h2>
+          <p>A Cathedra nasceu da tecnologia da Apptime para um propósito próprio: apresentar os fundamentos da fé católica de forma clara.</p>
+        </div>
+        <div class="case-detail">
+          <a class="case-project" href="https://cathedra.cc/?utm_source=andre" target="_blank" rel="noreferrer">
+            <img :src="projects[1].image" alt="" width="64" height="64" />
+            <span><strong>Cathedra</strong><small>Uma ideia própria, com tecnologia da Apptime.</small></span>
+            <ArrowUpRight :size="20" aria-hidden="true" />
+          </a>
+          <p>Assim como construímos a Cathedra, podemos conversar sobre uma plataforma de IA com a identidade e a proposta do seu negócio.</p>
+          <p>Você traz a ideia e o público que deseja atender. Nós avaliamos como adaptar a plataforma para essa necessidade.</p>
+          <NuxtLink class="case-cta" to="/captura">Conversar sobre minha ideia <ArrowRight :size="16" aria-hidden="true" /></NuxtLink>
+        </div>
+      </section>
+
       <footer class="footer">
-        <div class="socials" aria-label="Redes sociais">
+        <div id="social-links" class="socials" aria-label="Redes sociais">
           <a
             v-for="social in socials"
             :key="social.name"
@@ -251,6 +242,64 @@ a {
   width: min(100% - 64px, 1072px);
   margin: 0 auto;
 }
+.quick-links {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 28px;
+  padding: 22px 0 0;
+}
+.quick-links a {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  min-height: 44px;
+  color: #d5d2c9;
+  font-size: 13px;
+  text-decoration: none;
+  transition: color 0.2s;
+}
+.quick-links a:hover { color: #e7bf71; }
+.quick-links svg { color: #d2ae68; }
+.secondary-cta, .case-cta {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 40px;
+  color: #e6c783;
+  font-size: 14px;
+  text-decoration: none;
+}
+.secondary-cta:hover, .case-cta:hover { color: #f3f0e9; }
+.solutions {
+  display: grid;
+  grid-template-columns: 0.9fr 1.1fr;
+  gap: 48px;
+  padding: 52px 0 64px;
+  border-top: 1px solid rgba(221, 213, 193, 0.18);
+}
+.solutions-intro h2 {
+  max-width: 420px;
+  margin: 0;
+  font: 500 clamp(28px, 3vw, 38px)/1.18 'Playfair Display', Georgia, serif;
+  letter-spacing: -0.025em;
+}
+.solutions-intro h2 em { color: #d8b873; font-weight: 500; }
+.solutions-intro p {
+  max-width: 360px;
+  margin: 14px 0 0;
+  color: #b2b1ad;
+  font-size: 14px;
+  line-height: 1.6;
+}
+.case-project { display: flex; align-items: center; gap: 16px; padding-bottom: 18px; border-bottom: 1px solid rgba(221, 213, 193, 0.18); text-decoration: none; }
+.case-project img { width: 64px; height: 64px; object-fit: cover; border-radius: 12px; }
+.case-project > span { display: grid; flex: 1; gap: 5px; }
+.case-project strong { font: 600 24px/1.2 'Playfair Display', Georgia, serif; }
+.case-project small { color: #b2b1ad; font-size: 13px; }
+.case-project > svg { color: #d2ae68; }
+.case-detail p { margin: 18px 0 0; color: #b2b1ad; font-size: 14px; line-height: 1.6; }
+.case-cta { margin-top: 10px; }
 .section-heading h2 span {
   color: #d7b267;
 }
@@ -279,6 +328,37 @@ a {
   flex-direction: column;
   align-items: flex-start;
 }
+.hero-intro {
+  margin: 0;
+  color: #dec189;
+  font-size: 15px;
+  font-weight: 600;
+}
+.hero-profile {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  margin-top: 36px;
+}
+.hero-portrait {
+  width: 112px;
+  height: 112px;
+  border: 1px solid rgba(221, 213, 193, 0.3);
+  border-radius: 50%;
+  object-fit: cover;
+  object-position: center 30%;
+  filter: grayscale(1);
+}
+.profile-caption span {
+  font: 600 22px/1.3 'Playfair Display', Georgia, serif;
+}
+.profile-caption p {
+  margin: 7px 0 0;
+  color: #d2ae68;
+  font-size: 12px;
+  line-height: 1.65;
+}
+.profile-caption p:first-of-type { white-space: nowrap; }
 .product-shot {
   width: min(100%, 780px);
   margin: 20px 0 0;
@@ -351,12 +431,25 @@ a {
   font-size: 16px;
   line-height: 1.6;
 }
+.profile-caption .experience-proof {
+  margin-top: 5px;
+  color: #d2ae68;
+  font-size: 13px;
+  font-weight: 600;
+}
 .hero-actions {
   display: flex;
   flex-direction: column;
   align-items: flex-start;
   gap: 12px;
   margin-top: 28px;
+}
+.offer-copy {
+  max-width: 560px;
+  margin: 0 0 4px;
+  color: #e1d8c4;
+  font-size: 15px;
+  line-height: 1.6;
 }
 .primary-cta {
   min-height: 52px;
@@ -444,7 +537,7 @@ a {
   line-height: 1.6;
 }
 .projects {
-  padding: 160px 0 70px;
+  padding: 80px 0 70px;
 }
 .section-heading {
   display: flex;
@@ -593,6 +686,14 @@ a:focus-visible {
     flex: 1.15 1 0;
     min-width: 0;
   }
+  .hero-profile {
+    flex: 0.8 1 0;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 0;
+    text-align: center;
+  }
+  .hero-portrait { width: 220px; height: 220px; }
   .hero h1 {
     font-size: clamp(44px, 4.2vw, 56px);
   }
@@ -603,6 +704,8 @@ a:focus-visible {
   }
 }
 @media (max-width: 640px) {
+  .hero-profile { align-self: stretch; flex-direction: column; text-align: center; }
+  .profile-caption p:first-of-type { font-size: 12px; }
   .page-shell {
     width: min(100% - 36px, 520px);
   }
@@ -611,6 +714,9 @@ a:focus-visible {
     padding-top: 48px;
     padding-bottom: 36px;
   }
+  .quick-links { gap: 2px 20px; padding-top: 14px; }
+  .quick-links a { font-size: 12px; }
+  .solutions { grid-template-columns: 1fr; gap: 24px; padding: 38px 0 44px; }
   .hero h1 {
     font-size: clamp(43px, 11vw, 62px);
   }
@@ -624,6 +730,7 @@ a:focus-visible {
     align-items: stretch;
     margin-top: 22px;
   }
+  .primary-cta { padding-inline: 18px; font-size: 14px; text-align: center; }
   .cta-note {
     text-align: center;
   }
@@ -647,7 +754,7 @@ a:focus-visible {
     line-height: 1.55;
   }
   .projects {
-    padding: 120px 0 51px;
+    padding: 65px 0 51px;
   }
   .section-heading h2 {
     font-size: 29px;
@@ -715,6 +822,7 @@ a:focus-visible {
 .hero h1,
 .hero-copy,
 .hero-actions,
+.hero-profile,
 .product-shot,
 .about {
   animation: rise 0.8s cubic-bezier(0.2, 0.7, 0.2, 1) both;

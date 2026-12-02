@@ -42,9 +42,9 @@ const SUBMIT_URL = `https://api.apptime.ai/v2/forms/${FORM_ID}/submit`;
 const REDIRECT_URL = 'https://apptime.ai/?utm_source=andre';
 
 const defaultForm: FormDefinition = {
-  title: 'Plataforma de IA para sua esteira de produtos',
+  title: 'Sua plataforma de IA com a sua marca',
   description:
-    'Criamos soluções para agências e criadores de conteúdo venderem suas próprias IAs, com sua marca e otimizadas para o seu negócio.',
+    'Responda algumas perguntas para entendermos o que você busca e avaliar como a tecnologia da Apptime pode ajudar.',
   acceptingResponses: true,
   successMessage: 'Dados recebidos com sucesso! Redirecionando para a Apptime…',
   fields: [
@@ -112,7 +112,7 @@ const defaultForm: FormDefinition = {
 };
 
 useHead({
-  title: 'Plataforma de IA para sua esteira de produtos · André',
+  title: 'Sua plataforma de IA com a sua marca · André',
   meta: [
     {
       name: 'description',
@@ -364,7 +364,7 @@ async function handleSubmit() {
 
       <section class="capture-hero" aria-labelledby="capture-title">
         <h1 id="capture-title">
-          Plataforma de IA para<br /><em>sua esteira de produtos</em>
+          Sua plataforma de IA<br /><em>com a sua marca</em>
         </h1>
         <p class="capture-subtitle">
           {{ formDef.description }}
